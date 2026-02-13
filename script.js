@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (passwordEl.value.length < 8) { showError(errorPassword, passwordEl, "Password must be at least 8 characters"); ok = false; }
         if (!termsEl.checked) { showError(errorTerms, termsEl, "You must accept the terms"); ok = false; }
 
-        if (ok) alert("Registration successful! Welcome to the Travel Photo Club.");
+        if (ok) alert("Registration successful!");
     });
 
     var thumbs = document.querySelectorAll(".thumb");
